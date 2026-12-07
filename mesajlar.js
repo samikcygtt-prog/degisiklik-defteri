@@ -7,5 +7,9 @@ const mesajlar = [
   { no: "100223008", ad: "Sami Koçyiğit", mesaj: "Herkes bir satır eklesin, geçmişten kimin ne yazdığını göreceğiz." },
   { no: "OGRENCİNUMARANIZ", ad: "ADSOYAD", mesaj: "Herkes bir satır eklesin,},   
    
-  // --- Yeni satırlarınızı buraya, bu çizginin altına ekleyin ---    
+  // --- Yeni satırlarınızı buraya, bu çizginin altına ekleyin ---   
+  const mesajlar = [
+  { no: "100223009", ad: "Umut Sarıdere", mesaj: "Defteri açtık, ilk kuş bizden." },
+  { no: "100223001", ad: "Mehmet Ali", mesaj: "Herkes bir satır eklesin, geçmişten kimin ne yazdığını göreceğiz." },
+  { no: "100223009", ad: "Umut Sarıdere", mesaj: "Cristano ROnaldo,},     
 ];
